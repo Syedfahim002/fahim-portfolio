@@ -312,6 +312,7 @@
 
 .python-float {
   animation: pythonFloat 4.5s ease-in-out infinite;
+  transition: filter 0.3s ease;
   -webkit-mask-image: radial-gradient(circle, #000 46%, transparent 70%);
   mask-image: radial-gradient(circle, #000 46%, transparent 70%);
 }
@@ -320,28 +321,51 @@
   0%, 100% { transform: translateY(0px) scale(1); }
   50%      { transform: translateY(-10px) scale(1.03); }
 }
-#crimson-orb:hover .python-float {
-  filter: brightness(1.3) saturate(1.4);
-  transition: filter 0.3s ease;
+/* smooth in both directions */
+#orb-stage > div:first-child {
+  transition: transform 0.35s ease, background-color 0.35s ease;
 }
 
-#crimson-orb:hover .orb-ring {
-  border-color: rgba(169, 228, 247, 0.85);
-  box-shadow: 0 0 28px rgba(77, 182, 214, 0.75);
+/* mouse devices: orb lights up on hover */
+@media (hover: hover) and (pointer: fine) {
+  #crimson-orb:hover .python-float {
+    filter: brightness(1.3) saturate(1.4);
+  }
+
+  #crimson-orb:hover .orb-ring {
+    border-color: rgba(169, 228, 247, 0.85);
+    box-shadow: 0 0 28px rgba(77, 182, 214, 0.75);
+  }
+
+  #crimson-orb:hover .orb-ring-1 {
+    animation-duration: 3.5s;
+  }
+
+  #crimson-orb:hover .orb-ring-2 {
+    animation-duration: 4.5s;
+  }
+
+  #orb-stage:hover > div:first-child {
+    background-color: rgba(30, 126, 160, 0.55);
+    transform: scale(1.25);
+  }
 }
 
-#crimson-orb:hover .orb-ring-1 {
-  animation-duration: 3.5s;
-}
+/* touch devices: orb stays lit all the time */
+@media (hover: none), (pointer: coarse) {
+  .python-float {
+    filter: brightness(1.3) saturate(1.4);
+  }
 
-#crimson-orb:hover .orb-ring-2 {
-  animation-duration: 4.5s;
-}
+  .orb-ring {
+    border-color: rgba(169, 228, 247, 0.85);
+    box-shadow: 0 0 28px rgba(77, 182, 214, 0.75);
+  }
 
-#orb-stage:hover > div:first-child {
-  background-color: rgba(30, 126, 160, 0.55);
-  transform: scale(1.25);
-  transition: all 0.35s ease;
+  #orb-stage > div:first-child {
+    background-color: rgba(30, 126, 160, 0.55);
+    transform: scale(1.25);
+  }
 }
 .aurora-wave {
   animation: waveDrift 14s ease-in-out infinite alternate;
