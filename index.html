@@ -1,0 +1,389 @@
+ <!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soumik Islam Fahim | Portfolio</title>
+  <meta name="description" content="Portfolio of Soumik Islam Fahim, Python/Django and Flutter developer from Dhaka." />
+  <meta property="og:title" content="Soumik Islam Fahim | Portfolio" />
+  <meta property="og:description" content="Python/Django and Flutter developer. See my projects and get in touch." />
+  <meta property="og:type" content="website" />
+<meta property="og:url" content="https://YOUR-LIVE-URL.pages.dev/" />
+<meta property="og:image" content="https://YOUR-LIVE-URL.pages.dev/assets/preview.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body class="antialiased selection:bg-cyan-600/40 selection:text-white">
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Ambient Layers -->
+  <div class="aurora-blob aurora-1"></div>
+  <div class="aurora-blob aurora-2"></div>
+  <div class="aurora-blob aurora-3"></div>
+  <div id="cursor-spotlight"></div>
+  <div class="fixed inset-0 bg-grid pointer-events-none -z-10"></div>
+  <!-- Flowing Aurora Wave Pattern -->
+<div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden opacity-70">
+  <svg class="aurora-wave w-[130%] h-full -ml-[15%]" viewBox="0 0 1440 800" fill="none" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#1E7EA0" stop-opacity="0" />
+        <stop offset="45%" stop-color="#4DB6D6" stop-opacity="0.45" />
+        <stop offset="80%" stop-color="#104E6F" stop-opacity="0.25" />
+        <stop offset="100%" stop-color="#1E7EA0" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0B2A3D" stop-opacity="0" />
+        <stop offset="50%" stop-color="#A9E4F7" stop-opacity="0.32" />
+        <stop offset="100%" stop-color="#0B2A3D" stop-opacity="0" />
+      </linearGradient>
+      <filter id="waveBlur" x="-10%" y="-20%" width="120%" height="140%">
+        <feGaussianBlur stdDeviation="16" />
+      </filter>
+    </defs>
+
+    <path d="M-100,460 C250,240 520,580 860,360 C1140,180 1320,420 1540,260 L1540,560 C1280,680 1050,380 760,540 C460,700 200,440 -100,620 Z" fill="url(#waveGrad1)"/>
+    <path d="M-100,320 C280,500 560,200 900,380 C1180,520 1340,240 1540,360" stroke="url(#waveGrad2)" stroke-width="3"  />
+    <path d="M-100,360 C300,530 580,230 920,410 C1200,550 1360,270 1540,390" stroke="#A9E4F7" stroke-opacity="0.25" stroke-width="1.2" />
+    <path d="M-100,400 C320,560 600,260 940,440 C1220,580 1380,300 1540,420" stroke="#4DB6D6" stroke-opacity="0.16" stroke-width="1" />
+  </svg>
+</div>
+
+  <!-- Floating Glassmorphic Navbar -->
+  <header class="fixed top-4 inset-x-0 z-50 px-4">
+    <nav class="w-full max-w-[1400px] mx-auto rounded-full glass-card px-3 sm:px-5 gap-2 py-2.5 flex items-center justify-between shadow-2xl shadow-black/60">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-full bg-gradient-to-br from-cyan-600 to-cyan-900 flex items-center justify-center font-display font-bold text-xs tracking-wider text-white shadow-lg shadow-cyan-600/30 group-hover:scale-105 transition">
+          SIF
+        </span>
+        <span class="font-display font-semibold text-sm tracking-wide text-zinc-100 hidden sm:inline">
+          Soumik<span class="text-cyan-500">.dev</span>
+        </span>
+      </a>
+      <div class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+  <a href="#about" class="magnetic-btn px-4 py-1.5 rounded-full text-xs font-medium bg-cyan-600/15 text-cyan-300 border border-cyan-500/40 hover:bg-cyan-600 hover:text-white hover:shadow-lg hover:shadow-cyan-600/35">
+  All About Me
+</a>
+</div>
+
+
+      <div class="flex items-center gap-2">
+        <a href="assets/CV.pdf" download="Soumik_Islam_Fahim_CV.pdf" class="px-3 sm:px-4 whitespace-nowrap py-1.5 rounded-full text-[11px] sm:text-xs font-medium bg-white/5 text-zinc-200 border border-white/15 hover:border-cyan-500/50 hover:text-white transition">
+  Download CV
+</a>
+        <a href="#contact" class="magnetic-btn px-4 sm:px-4 whitespace-nowrap py-1.5 rounded-full text-xs font-medium bg-cyan-600/15 text-cyan-300 border border-cyan-500/40 hover:bg-cyan-600 hover:text-white hover:shadow-lg hover:shadow-cyan-600/35">
+          Get in Touch
+        </a>
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-full text-zinc-300 hover:bg-white/10">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden max-w-5xl mx-auto mt-2 rounded-2xl glass-card p-4 flex flex-col gap-3 text-sm text-zinc-300">
+      <a href="#about" class="mobile-nav-link py-1.5 px-3 rounded-lg hover:bg-white/5">All About Me</a>
+      <a href="#projects" class="mobile-nav-link py-1.5 px-3 rounded-lg hover:bg-white/5">Projects</a>
+      <a href="#stack" class="mobile-nav-link py-1.5 px-3 rounded-lg hover:bg-white/5">Tech Stack</a>
+     
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="max-w-[1400px] mx-auto px-5 sm:px-8 pt-20 pb-20">
+
+    <!-- HERO SECTION -->
+    <section class= "flex flex-col lg:flex-row lg:items-start justify-between gap-8 py-4">
+      <!-- Left: Kinetic Intro -->
+      <div class="flex-1 space-y-6 text-center lg:text-left lg:pt-8">
+        <div class="reveal-line">
+          <div class="reveal-inner delay-1 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-950/50 border border-cyan-500/30 text-xs font-mono-code text-cyan-300">
+            <span class="w-2 h-2 rounded-full bg-cyan-500 animate-pulse"></span>
+            Open to Junior Developer & Internship Roles
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <div class="reveal-line">
+            <p class="reveal-inner delay-1 font-mono-code text-sm text-cyan-400 tracking-wider uppercase">
+              &lt;Hello World /&gt; I'm
+            </p>
+          </div>
+          <div class="reveal-line">
+            <h1 class="reveal-inner delay-2 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.08]">
+              Soumik Islam <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-cyan-500 to-sky-600">Fahim</span>
+            </h1>
+          </div>
+          <div class="reveal-line">
+            <h2 class="reveal-inner delay-3 text-xl sm:text-2xl font-medium text-zinc-300">
+              Python/Django &amp; Flutter Developer
+            </h2>
+          </div>
+        </div>
+
+        <div class="reveal-line">
+          <p class="reveal-inner delay-4 text-zinc-400 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base leading-relaxed">
+         I'm a Computer Science diploma student from Dhaka who builds web apps with Python and Django, and mobile apps with Flutter. I'm learning to grow into a full-stack developer.
+          </p>
+        </div>
+
+        <div class="reveal-line pt-2">
+          <!-- Quick Highlights Row -->
+  <div class="pt-4 mb-4 grid grid-cols-3 gap-3 max-w-lg mx-auto lg:mx-0">
+  <div class="glass-card rounded-2xl p-3.5 border border-cyan-500/20 text-center lg:text-left">
+    <p class="text-lg sm:text-xl font-bold text-white font-display">Python</p>
+    <p class="text-[11px] text-cyan-400 font-mono-code">Django &amp; APIs</p>
+  </div>
+  <div class="glass-card rounded-2xl p-3.5 border border-cyan-500/20 text-center lg:text-left">
+    <p class="text-lg sm:text-xl font-bold text-white font-display">Flutter</p>
+    <p class="text-[11px] text-cyan-400 font-mono-code">Mobile Apps</p>
+  </div>
+  <div class="glass-card rounded-2xl p-3.5 border border-cyan-500/20 text-center lg:text-left">
+    <p class="text-lg sm:text-xl font-bold text-white font-display">Dhaka</p>
+    <p class="text-[11px] text-cyan-400 font-mono-code">CS Student</p>
+  </div>
+  </div>
+          <div class="reveal-inner delay-4 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+            <a href="#projects" class="magnetic-btn inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-cyan-600 to-sky-700 text-white font-medium text-sm shadow-lg shadow-cyan-600/30 hover:shadow-cyan-600/50">
+              View All Projects
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#connect" class="magnetic-btn inline-flex items-center gap-2 px-6 py-3 rounded-full glass-card text-zinc-200 font-medium text-sm hover:border-cyan-500/50 hover:text-white">
+              <i data-lucide="share-2" class="w-4 h-4 text-cyan-400"></i>
+              Dive into Socials
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Interactive 3D Crimson Orb + Live Terminal -->
+      <div class="flex-1 flex flex-col items-center justify-center gap-4 w-full max-w-md">
+    <div id="orb-stage" class="orb-stage flex items-center justify-center py-0 relative">
+    <div class="absolute w-72 h-72 rounded-full bg-cyan-600/25 blur-3xl pointer-events-none"></div>
+    <div id="crimson-orb" class="relative w-72 h-72 sm:w-96 sm:h-96 flex items-center justify-center transition-transform duration-150">
+    <div class="orb-ring orb-ring-1 z-10 pointer-events-none"></div>
+    <div class="orb-ring orb-ring-2 z-10 pointer-events-none"></div>
+    <img src="assets/pyorb.jpg" alt="Python 3D Crystal Orb" class="python-float w-72 h-72 sm:w-96 sm:h-96 object-    contain mix-blend-screen" />
+    </div>
+    </div>
+
+
+        <!-- Developer Terminal Card -->
+        <div class="w-full rounded-2xl glass-card p-4 border border-cyan-500/20 shadow-2xl shadow-black/60 -mt-3">
+          <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/10">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-500/70"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/70"></span>
+            </div>
+            <span class="font-mono-code text-[11px] text-zinc-500">soumik@dev:~/portfolio</span>
+          </div>
+          <div class="font-mono-code text-xs space-y-1.5 text-zinc-300">
+            <p><span class="text-cyan-400">$</span> whoami</p>
+            <p class="text-zinc-400 pl-3">&gt; Soumik Islam Fahim (Python/Django &amp; Flutter Developer)</p>
+            <p><span class="text-cyan-400">$</span> cat focus.json</p>
+            <p id="typing-terminal" class="text-cyan-300 pl-3 min-h-[2.75rem]"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK MARQUEE -->
+    <section id="stack" class="py-10 scroll-reveal">
+      <div class="flex items-center justify-between mb-4">
+        <span class="font-mono-code text-xs uppercase tracking-widest text-cyan-400">// Core Tech Stack</span>
+        <span class="text-xs text-zinc-500">Hover to pause</span>
+      </div>
+      <div class="marquee-wrap overflow-hidden rounded-2xl glass-card py-4">
+        <div id="stack-marquee" class="marquee-track gap-4 px-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+    <!-- ALL ABOUT ME SECTION -->
+<section id="about" class="py-16 scroll-reveal">
+  <div class="mb-10">
+    <span class="font-mono-code text-xs uppercase tracking-widest text-cyan-400">// Background &amp; Journey</span>
+    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">All About Me</h2>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- About Card -->
+    <div class="glass-card rounded-2xl p-6 border border-white/10 hover:border-cyan-500/45 transition">
+      <div class="w-10 h-10 rounded-xl bg-cyan-600/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
+        <i data-lucide="user" class="w-5 h-5"></i>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">About</h3>
+      <p class="text-sm text-zinc-400 leading-relaxed">
+        I'm Soumik Islam Fahim, a Computer Science student focused on writing clean, scalable code and building interactive web experiences.
+      </p>
+    </div>
+
+    <!-- Experience Card -->
+    <div class="glass-card rounded-2xl p-6 border border-white/10 hover:border-cyan-500/45 transition">
+      <div class="w-10 h-10 rounded-xl bg-cyan-600/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
+        <i data-lucide="briefcase" class="w-5 h-5"></i>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Experience</h3>
+      <div class="space-y-3 text-sm">
+        <div>
+          <p class="font-semibold text-zinc-200">Python &amp; Django Intern At PeopleNtech Instiute of it</p>
+          <p class="text-xs text-cyan-400 font-mono-code">OCT, 2026 — Present</p>
+          <p class="text-xs text-zinc-400 mt-1">Building full-stack web apps, APIs, and responsive user interfaces.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education Card -->
+    <div class="glass-card rounded-2xl p-6 border border-white/10 hover:border-cyan-500/45 transition">
+      <div class="w-10 h-10 rounded-xl bg-cyan-600/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
+        <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Education</h3>
+      <div class="space-y-3 text-sm">
+        <div>
+          <p class="font-semibold text-zinc-200">Diploma in Computer Science &amp; Engineering</p>
+          <p class="text-xs text-cyan-400 font-mono-code">INFRA POLYTECHNIC INSTITUTE</p>
+          <p class="text-xs text-zinc-400 mt-1">Focused on software engineering, data structures, and web technologies.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-16 scroll-reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="font-mono-code text-xs uppercase tracking-widest text-cyan-400">// Selected Work</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Featured Projects</h2>
+          <p class="text-zinc-400 text-sm mt-2 max-w-lg">
+            A selection of applications and systems I have built.
+          </p>
+        </div>
+        <div id="project-filters" class="flex flex-wrap gap-1.5 bg-zinc-900/80 p-1 rounded-full border border-white/10">
+  <button data-filter="All" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-cyan-600 text-white transition">All</button>
+  <button data-filter="Web" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium text-zinc-400 hover:text-white transition">Web</button>
+  <button data-filter="Mobile" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium text-zinc-400 hover:text-white transition">Mobile</button>
+</div>
+
+        
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically from PORTFOLIO_CONFIG.projects -->
+      </div>
+    </section>
+
+    <!-- DEDICATED SOCIAL MEDIA & CONTACT SECTION -->
+    <section id="connect" class="py-16 scroll-reveal">
+      <div class="mb-8">
+        <span class="font-mono-code text-xs uppercase tracking-widest text-cyan-400">// Connect &amp; Collaborate</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Socials &amp; Direct Contact</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+        <!-- DEDICATED SOCIAL MEDIA CARD (User Picture + Social Account Buttons) -->
+        <div class="lg:col-span-5 rounded-3xl glass-card p-6 sm:p-7 border border-cyan-500/25 flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute -top-20 -right-20 w-44 h-44 bg-cyan-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+          <div>
+            <!-- Profile Picture + Identity -->
+            <div class="flex items-center gap-4 mb-6">
+              <div class="relative shrink-0">
+                <div class="w-20 h-20 rounded-2xl p-[2px] bg-gradient-to-br from-cyan-500 via-sky-600 to-cyan-950 shadow-lg shadow-cyan-600/25">
+                  <div id="profile-avatar-container" class="w-full h-full rounded-[14px] bg-zinc-950 flex items-center justify-center overflow-hidden">
+                    <!-- Renders custom photo if avatarUrl is set, otherwise clean SIF developer avatar -->
+                  </div>
+                </div>
+                <span title="Online / Open to Connect" class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-emerald-500 border-2 border-zinc-950"></span>
+              </div>
+
+              <div>
+                <h3 class="text-xl font-bold text-white">Soumik Islam Fahim</h3>
+                <p class="text-sm text-cyan-400 font-medium">Python/Django &amp; Flutter Developer</p>
+                <p class="text-xs text-zinc-400 mt-1 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3 h-3 text-cyan-500"></i>
+                  Dhaka, Bangladesh
+                </p>
+              </div>
+            </div>
+
+            <p class="text-sm text-zinc-400 leading-relaxed mb-6">
+              Let's connect across platforms—check out my open-source code, engineering updates, or drop a direct message.
+            </p>
+          </div>
+
+          <!-- Social Media Account Buttons -->
+          <div id="social-buttons-list" class="space-y-2.5">
+            <!-- Populated from PORTFOLIO_CONFIG.socials -->
+          </div>
+        </div>
+
+        <!-- CONTACT FORM CARD -->
+        <div id="contact" class="lg:col-span-7 rounded-3xl glass-card p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <div>
+                <h3 class="text-2xl font-bold text-white">Send a Message</h3>
+                <p class="text-sm text-zinc-400 mt-1">Have a project or role in mind? Let's build something great.</p>
+              </div>
+              <button id="copy-email-btn" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-mono-code text-zinc-300 hover:border-cyan-500/50 hover:text-white transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i>
+                <span id="email-display">soumik.fahim@example.com</span>
+              </button>
+            </div>
+
+            <form id="contact-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-medium text-zinc-400 mb-1.5">Your Name</label>
+                  <input id="contact-name" type="text" required placeholder="John Doe" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900/90 border border-white/10 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-cyan-500 transition" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-zinc-400 mb-1.5">Email Address</label>
+                  <input id="contact-email" type="email" required placeholder="john@company.com" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900/90 border border-white/10 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-cyan-500 transition" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-zinc-400 mb-1.5">Message</label>
+                <textarea id="contact-message" rows="4" required placeholder="Tell me about your project, timeline, or opportunity..." class="w-full px-4 py-2.5 rounded-xl bg-zinc-900/90 border border-white/10 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-cyan-500 transition resize-none"></textarea>
+              </div>
+              <button type="submit" class="magnetic-btn w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-gradient-to-r from-cyan-600 to-sky-700 text-white font-medium text-sm shadow-lg shadow-cyan-600/25 hover:shadow-cyan-600/45">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-8 px-6 text-center text-xs text-zinc-500">
+    <p>&copy; <span id="year"></span> Soumik Islam Fahim. Engineered with clean frontend code.</p>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="px-4 py-3 rounded-xl glass-card border border-cyan-500/40 shadow-2xl flex items-center gap-2.5 text-sm text-white">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
+      <span id="toast-msg">Action completed!</span>
+    </div>
+  </div>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
