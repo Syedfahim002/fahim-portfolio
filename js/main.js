@@ -64,7 +64,7 @@ let activeFilter = "All";
           <div>
             <!-- Project Screenshot -->
             <div class="relative aspect-video overflow-hidden bg-zinc-900 border-b border-white/10">
-              <img src="${proj.screenshot}" alt="${proj.title} screenshot" class="thumb-img w-full h-full object-cover" />
+            <img src="${proj.screenshot}" alt="${proj.title} screenshot" loading="lazy" decoding="async" class="thumb-img w-full h-full object-cover" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
               <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-mono-code uppercase tracking-wider bg-black/70 border border-cyan-500/40 text-cyan-300 backdrop-blur-md">
                 ${proj.category}
@@ -183,6 +183,7 @@ let activeFilter = "All";
       if (window.lucide) lucide.createIcons();
 
       // Cursor Spotlight & 3D Orb Parallax
+    if (window.matchMedia("(hover: hover)").matches) {
      const orb = document.getElementById("crimson-orb");
     let mouseRaf = null;
     window.addEventListener("mousemove", e => {
@@ -198,6 +199,7 @@ let activeFilter = "All";
     mouseRaf = null;
   });
 }, { passive: true });
+    }
 
       // Scroll Progress Bar
       window.addEventListener("scroll", () => {

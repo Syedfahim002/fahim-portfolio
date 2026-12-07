@@ -4,18 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Soumik Islam Fahim | Portfolio</title>
+  <link rel="icon" href="assets/favicon.png" />
   <meta name="description" content="Python/Django and Flutter developer from Dhaka, building web apps and mobile apps. See my projects, tech stack and get in touch." />
   <meta property="og:title" content="Soumik Islam Fahim | Portfolio" />
   <meta property="og:description" content="Python/Django and Flutter developer from Dhaka, building web apps and mobile apps. See my projects, tech stack and get in touch." />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Soumik Islam Fahim" />
 <meta property="og:url" content="https://soumik-fahim.pages.dev/" />
 <meta property="og:image" content="https://soumik-fahim.pages.dev/assets/preview.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+ 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tailwind.css" />
   <link rel="stylesheet" href="css/style.css" />
 
 </head>
@@ -94,6 +97,7 @@
       <a href="#about" class="mobile-nav-link py-1.5 px-3 rounded-lg hover:bg-white/5">All About Me</a>
       <a href="#projects" class="mobile-nav-link py-1.5 px-3 rounded-lg hover:bg-white/5">Projects</a>
       <a href="#stack" class="mobile-nav-link py-1.5 px-3 rounded-lg hover:bg-white/5">Tech Stack</a>
+      <a href="#connect" class="mobile-nav-link py-1.5 px-3 rounded-lg hover:bg-white/5">Contact</a>
      
     </div>
   </header>
@@ -166,13 +170,13 @@
       </div>
 
       <!-- Right: Interactive 3D Crimson Orb + Live Terminal -->
-      <div class="flex-1 flex flex-col items-center justify-center gap-4 w-full max-w-md">
+      <div class="hero-right flex-1 flex flex-col items-center justify-center gap-4 w-full max-w-md">
     <div id="orb-stage" class="orb-stage flex items-center justify-center py-0 relative">
     <div class="absolute w-72 h-72 rounded-full bg-cyan-600/25 blur-3xl pointer-events-none"></div>
     <div id="crimson-orb" class="relative w-72 h-72 sm:w-96 sm:h-96 flex items-center justify-center transition-transform duration-150">
     <div class="orb-ring orb-ring-1 z-10 pointer-events-none"></div>
     <div class="orb-ring orb-ring-2 z-10 pointer-events-none"></div>
-    <img src="assets/pyorb.jpg" alt="Python 3D Crystal Orb" class="python-float w-72 h-72 sm:w-96 sm:h-96 object-    contain mix-blend-screen" />
+    <img src="assets/pyorb.jpg" alt="Python 3D Crystal Orb" class="python-float w-72 h-72 sm:w-96 sm:h-96 object-contain mix-blend-screen" />
     </div>
     </div>
 
@@ -383,6 +387,7 @@
       <span id="toast-msg">Action completed!</span>
     </div>
   </div>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
 </body>
